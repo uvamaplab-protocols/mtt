@@ -9,11 +9,11 @@
         {
             "type": "Buttons",
             "buttons": [
-                "0:: Not at all true",
-                " 1:: Mostly not true",
-                " 2:: A little true",
-                " 3:: Mostly true",
-                " 4:: Always true"
+                "0::Not at all true",
+                "1::Mostly not true",
+                "2::A little true",
+                "3::Mostly true",
+                "4::Always true"
             ],
             "selectable": true,
             "name": "10",

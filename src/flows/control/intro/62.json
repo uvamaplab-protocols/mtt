@@ -10,10 +10,10 @@
             "type": "Buttons",
             "buttons": [
                 "0::1 - Doesn't pop up in my mind",
-                " 1::2 - Unlikley to pop up in my mind",
-                " 2::3 - Might pop up in my mind",
-                " 3::4 - Likley to pop up in my mind",
-                " 4::5 - Definitely pops up in my mind"
+                "1::2 - Unlikley to pop up in my mind",
+                "2::3 - Might pop up in my mind",
+                "3::4 - Likley to pop up in my mind",
+                "4::5 - Definitely pops up in my mind"
             ],
             "selectable": true,
             "name": "6B",

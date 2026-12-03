@@ -10,10 +10,10 @@
             "type": "Buttons",
             "buttons": [
                 "Less than 6 months",
-                " 6 months to a year",
-                " 1-2 years",
-                " More than 2 years",
-                " Prefer not to answer"
+                "6 months to a year",
+                "1-2 years",
+                "More than 2 years",
+                "Prefer not to answer"
             ],
             "selectable": true,
             "name": "9",

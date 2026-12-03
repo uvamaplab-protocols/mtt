@@ -9,11 +9,11 @@
         {
             "type": "Buttons",
             "buttons": [
-                "0:: Not at all",
-                " 1:: Several days",
-                " 2:: More than half the days",
-                " 3:: Nearly every day",
-                " 4:: Prefer not to answer"
+                "0::Not at all",
+                "1::Several days",
+                "2::More than half the days",
+                "3::Nearly every day",
+                "4::Prefer not to answer"
             ],
             "selectable": true,
             "name": "6",

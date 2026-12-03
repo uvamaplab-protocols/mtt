@@ -10,12 +10,12 @@
             "type": "Picker",
             "items": [
                 "6th grade",
-                " 7th grade",
-                " 8th grade",
-                " 9th grade",
-                " 10th grade",
-                " 11th grade",
-                " 12th grade"
+                "7th grade",
+                "8th grade",
+                "9th grade",
+                "10th grade",
+                "11th grade",
+                "12th grade"
             ],
             "name": "7",
             "variable_name": "7"

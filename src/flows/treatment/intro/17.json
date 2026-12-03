@@ -10,9 +10,9 @@
             "type": "Buttons",
             "buttons": [
                 "1::Yes",
-                " 2::No",
-                " 3::I don't know",
-                " 4::Prefer not to answer"
+                "2::No",
+                "3::I don't know",
+                "4::Prefer not to answer"
             ],
             "selectable": true,
             "name": "3",
