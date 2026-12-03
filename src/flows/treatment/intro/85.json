@@ -1,10 +1,14 @@
 {
-    "header_text": "Comprehension / Engagement",
+    "header_text": "Taking a Test",
     "header_icon": "assets/subtitle.png",
     "elements": [
         {
             "type": "Text",
-            "text": "What are you hoping to get out of the MindTrails-Teen program? Select all that apply."
+            "text": "Taking a Test"
+        },
+        {
+            "type": "Media",
+            "url": "./images/513.jpg"
         }
     ]
 }

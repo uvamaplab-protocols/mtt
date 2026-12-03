@@ -1,15 +1,23 @@
 {
-    "header_text": "Learning Goals",
+    "header_text": "Important Text",
     "header_icon": "assets/subtitle.png",
     "elements": [
         {
             "type": "Text",
-            "text": "Please press play on the training video to learn more!"
+            "text": "You feel your heart racing as you write a long text to a friend about something important to you. After a few hours go by, they still haven’t responded. You think their lack of response means they are..."
         },
         {
-            "type": "Media",
-            "url": "/videos/video4.mp4",
-            "border": false
+            "type": "WordPuzzle",
+            "name": "Important Text_Social Situations_puzzle1",
+            "correct_feedback": "Correct!",
+            "incorrect_feedback": "Oops! That doesn't seem right. Please wait a moment and try again.",
+            "incorrect_delay": 5000,
+            "display_delay": 2000,
+            "words": [
+                "busy"
+            ],
+            "missing_letter_count": 1
         }
-    ]
+    ],
+    "navigation_conditions": "wait_for_correct"
 }

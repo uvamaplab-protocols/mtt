@@ -1,0 +1,23 @@
+{
+    "header_text": "Tripping on the Stairs",
+    "header_icon": "assets/subtitle.png",
+    "elements": [
+        {
+            "type": "Text",
+            "text": "You are running a few minutes late to class, and you race up the main staircase. As you are running, you trip and fall in an awkward way, and your face turns red as you feel a rush of humiliation. The other people in the hallway are probably wondering if you are..."
+        },
+        {
+            "type": "WordPuzzle",
+            "name": "Tripping on the Stairs_Social Situations_puzzle1",
+            "correct_feedback": "Correct!",
+            "incorrect_feedback": "Oops! That doesn't seem right. Please wait a moment and try again.",
+            "incorrect_delay": 5000,
+            "display_delay": 2000,
+            "words": [
+                "okay"
+            ],
+            "missing_letter_count": 1
+        }
+    ],
+    "navigation_conditions": "wait_for_correct"
+}

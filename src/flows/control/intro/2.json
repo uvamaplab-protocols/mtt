@@ -11,7 +11,12 @@
             "buttons": [
                 "0::Girl",
                 " 1::Boy",
-                " 2::Nonbinary, 3::Genderfluid/Genderqueer, 4:: Agender, 5:: Questioning/Unsure, 6:: Gender identity not listed (please specify), 99::Prefer not to answer"
+                " 2::Nonbinary",
+                " 3::Genderfluid/Genderqueer",
+                " 4::Agender",
+                " 5::Questioning/Unsure",
+                " 6::Gender identity not listed (please specify)",
+                " 99::Prefer not to answer"
             ],
             "selectable": true,
             "name": "1A",

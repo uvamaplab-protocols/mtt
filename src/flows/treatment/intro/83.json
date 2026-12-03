@@ -1,5 +1,14 @@
 {
-    "header_text": "Practice CBM-I",
+    "header_text": "Important Text",
     "header_icon": "assets/subtitle.png",
-    "elements": []
+    "elements": [
+        {
+            "type": "Text",
+            "text": "Important Text"
+        },
+        {
+            "type": "Media",
+            "url": "./images/54.jpg"
+        }
+    ]
 }
